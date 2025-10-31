@@ -1,0 +1,17 @@
+body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      margin-top: 50px;
+      background: linear-gradient(rgb(178, 245, 178), rgb(72, 188, 218),rgb(231, 231, 162),PINK, ORANGE);
+    }
+    input {
+      padding: 10px;
+      font-size: 18px;
+      width: 250px;
+    }
+    .box {
+      border: 1px solid black;
+      width: 400px;
+      margin: 20px auto;
+      padding: 10px;
+    }
